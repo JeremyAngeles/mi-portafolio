@@ -2,7 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { 
   MessageSquare, ExternalLink, LayoutDashboard, Clock, 
-  Layout, Store, CalendarCheck, Bot, ChevronRight 
+  Layout, Store, CalendarCheck, Bot, ChevronRight, RefreshCw 
 } from 'lucide-react'; 
 import Skills from '../components/Skills';
 import Timeline from '../components/Timeline';
@@ -10,6 +10,7 @@ import Education from '../components/Education';
 import Extras from '../components/Extras';
 
 // 1. IMPORTAMOS LOGOS
+import logoClinicaPiel from '../assets/icono-clinica-de-la-piel.png';
 import logoKaren from '../assets/logo-karen.png';
 import logoJhon from '../assets/logo-jhon.png';
 import logomiderma from '../assets/logo-miderma.png'; 
@@ -17,6 +18,7 @@ import logoOrbital from '../assets/logo-orbital.png';
 import logoSalva from '../assets/logo-salva.png';
 
 // 2. IMPORTAMOS PREVIEWS 
+import previewClinicaPiel from '../assets/principio-web-clinica.png';
 import previewKaren from '../assets/preview-karen.png';
 import previewConsultorio from '../assets/preview-consultorio.png';
 import previewMiderma from '../assets/preview-miderma.png'; 
@@ -24,6 +26,15 @@ import previewOrbital from '../assets/preview-orbital.png';
 
 // 3. TUS PROYECTOS ACTUALIZADOS
 const projects = [
+  {
+    logo: logoClinicaPiel,
+    preview: previewClinicaPiel,
+    title: "Clínica de la Piel // Rediseño & Optimización Web",
+    description: "Remodelación integral y reestructuración de plataforma web en WordPress. Se corrigieron fallos de diseño, maquetación y rendimiento para lograr una interfaz moderna, rápida, 100% adaptable a móviles y optimizada para la captación de pacientes.",
+    tags: ["WordPress", "UI/UX Redesign", "Optimización Web", "SEO & Analytics"],
+    url: "https://www.clinicadelapiel.com/",
+    status: "Terminado"
+  },
   {
     logo: logoKaren, 
     preview: previewKaren,
@@ -81,6 +92,13 @@ const servicesList = [
     wspLink: "https://wa.me/51960973706?text=Hola%20Jeremy,%20quiero%20cotizar%20una%20Landing%20Page%20corporativa."
   },
   {
+    icon: RefreshCw,
+    title: "Rediseño & Optimización Web",
+    desc: "Renuevo páginas web lentas, desactualizadas o mal programadas (WordPress o código) para mejorar su diseño y conversión.",
+    features: ["Remodelación en WordPress y React", "Corrección de errores y diseño móvil", "Configuración de Pixel, Analytics y SEO"],
+    wspLink: "https://wa.me/51960973706?text=Hola%20Jeremy,%20quiero%20cotizar%20el%20redise%C3%B1o%20y%20optimizaci%C3%B3n%20de%20mi%20p%C3%A1gina%20web."
+  },
+  {
     icon: Store,
     title: "Catálogo & Ventas por WhatsApp",
     desc: "Muestra tus productos en una tienda virtual y recibe los pedidos directamente a tu WhatsApp, listo para cerrar la venta.",
@@ -98,7 +116,7 @@ const servicesList = [
     icon: Bot,
     title: "Chatbots & Automatizaciones",
     desc: "Ahorra tiempo respondiendo mensajes. Chatbots para WhatsApp conectados a Google Calendar, Excel, etc.",
-    features: ["Respuestas 24/7 a clientes", "Conexión con Google Calender/Google Sheets", "Registro automático de datos"],
+    features: ["Respuestas 24/7 a clientes", "Conexión con Google Calendar/Google Sheets", "Registro automático de datos"],
     wspLink: "https://wa.me/51960973706?text=Hola%20Jeremy,%20quiero%20cotizar%20un%20Chatbot%20y%20automatizaciones."
   }
 ];
