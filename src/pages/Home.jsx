@@ -57,10 +57,10 @@ const projects = [
     logo: logoOrbital, 
     preview: previewOrbital, 
     title: "Orbital Salud // E-commerce & Salud",
-    description: "Desarrollo de plataforma web orientada a la venta de productos médicos. Actualmente en fase de integración con Salud Tools para automatizar el agendamiento de citas médicas, unificando comercio electrónico y gestión de pacientes en un solo ecosistema moderno.",
-    tags: ["React", "JavaScript", "Tailwind CSS"],
+    description: "Plataforma web full-stack para clínica médica y venta de productos. Integra reserva automatizada de citas sincronizada con Google Calendar y Google Sheets, además de pasarela de pagos en línea con Culqi en un ecosistema moderno.",
+    tags: ["React", "Node.js", "MySQL", "Culqi", "Tailwind CSS"],
     url: "https://www.orbitalsalud.pe/",
-    status: "En proceso"
+    status: "Terminado"
   },
   {
     logo: logoSalva, 
@@ -244,13 +244,14 @@ const Home = () => {
           TRABAJOS DESTACADOS
         </motion.h3>
         
-        <motion.div 
-          variants={staggerContainer} initial="hidden" whileInView="visible" viewport={{ once: true, margin: "-50px" }}
-          className="space-y-12"
-        >
+        <div className="space-y-12">
           {projects.map((proj, index) => (
             <motion.div 
-              variants={fadeInUp} key={index} 
+              variants={fadeInUp}
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true, amount: 0.1 }}
+              key={index} 
               className="group border border-mi-borde rounded-[2rem] p-8 md:p-12 hover:border-mi-acento/50 transition-colors bg-[#030303] relative overflow-hidden"
             >
               <div className="absolute inset-0 bg-mi-acento/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
@@ -307,7 +308,7 @@ const Home = () => {
               </div>
             </motion.div>
           ))}
-        </motion.div>
+        </div>
       </section>
 
       <Education />
