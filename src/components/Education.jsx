@@ -28,8 +28,7 @@ const Education = () => {
           <p className="text-xl text-mi-gris font-light mb-6">Ingeniería de Software</p>
           
           <div className="flex gap-3 font-mono text-xs text-mi-gris flex-wrap justify-center md:justify-start">
-            <span className="bg-white text-black font-bold px-5 py-2.5 rounded-full">5to Ciclo (Cursando)</span>
-            <span className="bg-[#111] border border-mi-borde px-5 py-2.5 rounded-full">2023 - 2026</span>
+            <span className="bg-white text-black font-bold px-5 py-2.5 rounded-full">Egresado</span>
           </div>
         </div>
 
