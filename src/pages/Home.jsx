@@ -27,21 +27,21 @@ import previewOrbital from '../assets/preview-orbital.png';
 // 3. TUS PROYECTOS ACTUALIZADOS
 const projects = [
   {
-    logo: logoClinicaPiel,
-    preview: previewClinicaPiel,
-    title: "Clínica de la Piel // Rediseño & Optimización Web",
-    description: "Remodelación integral y reestructuración de plataforma web en WordPress. Se corrigieron fallos de diseño, maquetación y rendimiento para lograr una interfaz moderna, rápida, 100% adaptable a móviles y optimizada para la captación de pacientes.",
-    tags: ["WordPress", "UI/UX Redesign", "Optimización Web", "SEO & Analytics"],
-    url: "https://www.clinicadelapiel.com/",
-    status: "Terminado"
-  },
-  {
     logo: logoKaren, 
     preview: previewKaren,
     title: "E-Health Dermatología Dra. Karen Ángeles",
     description: "Digitalización de consultorio médico mediante SPA. Interfaz premium con animaciones fluidas, hooks avanzados React y optimización para captación de pacientes vía WhatsApp. 100% responsive mobile-first.",
     tags: ["React", "JS (ES6+)", "Tailwind", "Framer Motion"],
     url: "https://karenangelesderma.com/",
+    status: "Terminado"
+  },
+  {
+    logo: logoSalva, 
+    preview: "/salvar-foto.png", 
+    title: "Salvar Dermoplástica", 
+    description: "Sitio web especializado en servicios dermoplásticos. Diseño estético, limpio y moderno con un fuerte enfoque en la experiencia del paciente y conversión.",
+    tags: ["React", "Frontend", "Tailwind CSS"],
+    url: "https://salvardermatoplastica.com/",
     status: "Terminado"
   },
   {
@@ -63,12 +63,12 @@ const projects = [
     status: "Terminado"
   },
   {
-    logo: logoSalva, 
-    preview: "/salvar-foto.png", 
-    title: "Salvar Dermoplástica", 
-    description: "Sitio web especializado en servicios dermoplásticos. Diseño estético, limpio y moderno con un fuerte enfoque en la experiencia del paciente y conversión.",
-    tags: ["React", "Frontend", "Tailwind CSS"],
-    url: "https://salvardermatoplastica.com/",
+    logo: logoClinicaPiel,
+    preview: previewClinicaPiel,
+    title: "Clínica de la Piel // Rediseño & Optimización Web",
+    description: "Remodelación integral y reestructuración de plataforma web en WordPress. Se corrigieron fallos de diseño, maquetación y rendimiento para lograr una interfaz moderna, rápida, 100% adaptable a móviles y optimizada para la captación de pacientes.",
+    tags: ["WordPress", "UI/UX Redesign", "Optimización Web", "SEO & Analytics"],
+    url: "https://www.clinicadelapiel.com/",
     status: "Terminado"
   },
   {
